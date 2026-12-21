@@ -120,7 +120,7 @@ const eleventyImageOptions = {
 	imgOptions: {
 		widths: [300, 600, 1200, 1800, 2150],
 		urlPath: "/img/",
-		outputDir: "./dist/img/",
+		outputDir: "./_site/img/",
 		formats: ["avif", "jpeg"],
 	},
 	globalAttributes: {

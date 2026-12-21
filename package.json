@@ -16,11 +16,11 @@
   },
   "type": "module",
   "scripts": {
-    "clean": "rm -rf dist",
-    "build:files": "npx @11ty/eleventy",
+    "clean": "rm -rf _site",
+    "build:files": "eleventy",
     "build": "run-p build:*",
-    "serve:files": "npx @11ty/eleventy --quiet --incremental --serve",
-    "serve": "run-p serve:*"
+    "dev": "eleventy --quiet --incremental --serve --port=8080",
+    "serve": "npm run dev"
   },
   "dependencies": {
     "@11ty/eleventy": "^3.1.6",

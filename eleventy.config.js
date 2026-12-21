@@ -49,8 +49,7 @@ export default function (eleventyConfig) {
 	return {
 		dir: {
 			input: "src",
-			output: "dist",
-			data: "_data",
+			output: "_site",
 		},
 		templateFormats: ["css", "html", "md", "njk", "11ty.js"],
 		markdownTemplateEngine: "njk",
